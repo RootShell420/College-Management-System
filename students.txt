@@ -1,0 +1,5 @@
+ID: STU001 | Name: Aarav Sharma | Department: Computer Science | Year: 3 | Email: aarav.sharma@college.edu
+ID: STU002 | Name: Priya Nair | Department: Electronics & Communication | Year: 2 | Email: priya.nair@college.edu
+ID: STU003 | Name: Rohan Verma | Department: Mechanical Engineering | Year: 4 | Email: rohan.verma@college.edu
+ID: STU004 | Name: Sneha Iyer | Department: Information Technology | Year: 1 | Email: sneha.iyer@college.edu
+ID: STU005 | Name: Vikram Patel | Department: Civil Engineering | Year: 3 | Email: vikram.patel@college.edu
